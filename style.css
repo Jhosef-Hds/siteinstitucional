@@ -1,0 +1,125 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #222;
+}
+
+/* HEADER */
+
+header {
+    text-align: center;
+    padding: 60px 20px 40px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+header p {
+    opacity: 0.7;
+}
+
+/* GRID */
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* CARD */
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    text-align: center;
+    position: relative;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+.price {
+    font-size: 28px;
+    font-weight: bold;
+    margin: 15px 0 20px;
+}
+
+/* LISTA */
+
+ul {
+    list-style: none;
+    text-align: left;
+    margin-bottom: 25px;
+}
+
+ul li {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+/* BOTÕES */
+
+.btn {
+    display: block;
+    text-decoration: none;
+    background: #25d366;
+    color: white;
+    padding: 14px;
+    border-radius: 50px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.btn.secondary {
+    background: #111;
+}
+
+/* DESTAQUE */
+
+.featured {
+    transform: scale(1.05);
+    border: 2px solid #25d366;
+}
+
+.badge {
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    background: #25d366;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 50px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 14px;
+    opacity: 0.6;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .featured {
+        transform: scale(1);
+    }
+}
